@@ -2,7 +2,7 @@ console.clear();
 
 gsap.registerPlugin(ScrollTrigger);
 
-window.addEventListener("load", () => {
+imagesLoaded(document.querySelector(".wrapper"), function () {
   gsap
     .timeline({
       scrollTrigger: {
@@ -27,6 +27,6 @@ window.addEventListener("load", () => {
         transformOrigin: "center center",
         ease: "power1.inOut",
       },
-      "<",
+      "<"
     );
 });
